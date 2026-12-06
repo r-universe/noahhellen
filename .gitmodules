@@ -5,3 +5,4 @@
 [submodule "missr"]
 	path = missr
 	url = https://github.com/noahhellen/missr
+	subdir = r
